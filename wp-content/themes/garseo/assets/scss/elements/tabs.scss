@@ -1,0 +1,179 @@
+.pxl--hide-arrow {
+    .pxl-tabs {
+        .pxl-tabs--title{
+            display: none;
+        }
+    }
+}
+.pxl-tabs {
+    .pxl-item--title {
+        cursor: pointer;
+        @include transition(all .25s cubic-bezier(.645,.045,.355,1));
+    }
+    .pxl-item--content {
+        display: none;
+    }
+    .elementor-section.elementor-section-stretched {
+        width: auto !important;
+        left: 0 !important;
+    }
+    &.tab-effect-fade {
+        .pxl-item--content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100% !important;
+            display: block !important;
+            opacity: 0 !important;
+            visibility: hidden;
+            @include transition(all .25s cubic-bezier(.645,.045,.355,1));
+            &.active {
+                position: static;
+                opacity: 1 !important;
+                visibility: visible;
+            }
+        }
+        .pxl-tabs--content {
+            position: relative;
+        }
+    }
+}
+
+.over-hd {
+    overflow: hidden;
+}
+//time table
+.tt_navigation_cell  {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-position: center;
+    background-size: cover;
+
+    .tt_tabs_navigation {
+        li {
+            margin:7px !important;
+            @media (max-width: 1024px) {
+                margin-left: 0 !important;
+            }
+        }
+        li{  
+            a{
+                border-radius: 1115px;
+                color: $secondary_color !important;
+                border:1px solid #dadee2 !important;
+                @extend .ft-theme-default;
+                font-size: 15px !important;
+                padding:0px 35px !important;
+                transition: .3s !important;
+                line-height: 41px !important;
+                @media (max-width: 1024px) {
+                    padding: 0 15px !important;
+                    line-height: 35px !important;
+                }
+                &:hover {
+                    background-color: $primary_color;
+                    border-color: $primary_color !important ;
+                }
+            }
+            &.ui-tabs-active {
+                a{
+                    background-color: $primary_color;
+                    border-color: $primary_color !important ;
+                }
+            }
+        }
+    }
+}
+.tt_navigation_cell {
+    margin-bottom: 42px !important;
+}
+.tt_timetable {
+    @media (min-width: 768px) {
+        border-right: 1px solid #dfe3e6 !important;
+        border-bottom: 1px solid #dfe3e6 !important;
+    }
+    thead {
+        tr {
+            th {
+                border-top: 1px solid #dfe3e6 !important;
+                border-left: 1px solid #dfe3e6 !important;
+                background-color: #eaf8ff;
+                font-size: 17px;
+                color: $secondary_color !important;
+                @extend .ft-theme-default;
+                font-weight: 500;
+                line-height: 66px;
+            }
+        }
+    }
+
+    tbody {
+        tr {
+            td {
+                border-top: 1px solid #dfe3e6 !important;
+                border-left: 1px solid #dfe3e6 !important;
+            }
+        }
+    }
+    .tt_hours_column {
+        font-size: 17px;
+        color: $secondary_color !important;
+        @extend .ft-theme-default;
+    }
+    
+    .before_hour_text {
+        font-size: 13px !important;
+        color: #3D4C5E !important;
+        font-family: 'Inter',sans-serif;
+        font-weight: 400 !important;
+    }
+}
+body .tt_timetable .event {
+    .event_header {
+        font-size: 15px !important;
+        color: $secondary_color !important;
+        @extend .ft-theme-default;
+        font-weight: 400 !important;
+        margin-top: 17px;
+    }
+}
+table.tt_timetable {
+    border-spacing: 0 !important;
+}
+//end timetable
+.pxl-tabs1,.pxl-navigation-tab {
+    .pxl-tabs--title {
+        padding:  8px 10px;
+        display: inline-flex;
+        column-gap: 5px;
+        align-items: center;
+        border-radius: 1000px;
+        background-color: #fff;
+        box-shadow: 0px 39.574px 131.915px 0px rgba(0, 0, 0, 0.17);
+        .pxl-item--title  {
+            display: block;
+            line-height: 46px;
+            padding: 0 24px;
+            color: #3D4C5E;
+            font-weight: 500;
+            border-radius: 100px;
+            @include transition(all .25s cubic-bezier(.645,.045,.355,1));
+            &.active {
+                background-color: #6254E7;
+                color: #fff;
+            }
+        }
+    }
+}
+
+/////
+.pxl-tabs--title {
+    .pxl-item--title {
+        cursor: pointer;
+    }
+    .pxl-item--title.active {
+        pointer-events: none;
+    }
+}

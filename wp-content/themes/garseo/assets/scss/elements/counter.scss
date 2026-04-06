@@ -1,0 +1,192 @@
+.pxl-counter {
+	.pxl--counter-number {
+		display: inline-flex;
+		flex-wrap: wrap;
+		align-items: center;
+	}
+}
+.title-full-w {
+	width: 100%;
+}
+.pxl-counterslide {
+	display: -moz-inline-box;
+	-moz-box-orient: vertical;
+	display: inline-flex;
+	vertical-align: middle;
+	*vertical-align: auto;
+	position: relative;
+	.pxl-counterslide-inside {
+		display: inline-flex;
+	}
+	.pxl-counterslide-digit-spacer {
+		visibility: hidden;
+	}
+	.pxl-counterslide-digit, .pxl-counterslide-digit-spacer {
+		display: -moz-inline-box;
+		-moz-box-orient: vertical;
+		display: inline-flex;
+		vertical-align: middle;
+		*vertical-align: auto;
+		position: relative;
+	}
+	.pxl-counterslide-digit-inner {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		overflow: hidden;
+	}
+	.pxl-counterslide-ribbon {
+		display: block;
+	}
+	.pxl-counterslide-ribbon-inner {
+		display: block;
+		-webkit-backface-visibility: hidden;
+	}
+	.pxl-counterslide-value {
+		display: block;
+		-webkit-transform: translateZ(0);
+	}
+	.pxl-counterslide-value.pxl-counterslide-last-value {
+		position: absolute;
+	}
+	&.pxl-counterslide-animating-up .pxl-counterslide-ribbon-inner {
+		-webkit-transition: -webkit-transform 2s;
+		-moz-transition: -moz-transform 2s;
+		-ms-transition: -ms-transform 2s;
+		-o-transition: -o-transform 2s;
+		transition: transform 2s;
+	}
+	&.pxl-counterslide-animating-up.pxl-counterslide-animating .pxl-counterslide-ribbon-inner {
+		-webkit-transform: translateY(-100%);
+		-moz-transform: translateY(-100%);
+		-ms-transform: translateY(-100%);
+		-o-transform: translateY(-100%);
+		transform: translateY(-100%);
+	}
+	&.pxl-counterslide-animating-down .pxl-counterslide-ribbon-inner {
+		-webkit-transform: translateY(-100%);
+		-moz-transform: translateY(-100%);
+		-ms-transform: translateY(-100%);
+		-o-transform: translateY(-100%);
+		transform: translateY(-100%);
+	}
+	&.pxl-counterslide-animating-down.pxl-counterslide-animating .pxl-counterslide-ribbon-inner {
+		-webkit-transition: -webkit-transform 2s;
+		-moz-transition: -moz-transform 2s;
+		-ms-transition: -ms-transform 2s;
+		-o-transition: -o-transform 2s;
+		transition: transform 2s;
+		-webkit-transform: translateY(0);
+		-moz-transform: translateY(0);
+		-ms-transform: translateY(0);
+		-o-transform: translateY(0);
+		transform: translateY(0);
+	}
+}
+
+.title-full-w {
+	width: 100%;
+}
+
+.pxl-counter1 {
+	.pxl-counter--suffix {
+		display: inline-block;
+	}
+	i {
+		font-size: 43px;
+	}
+	svg {
+		fill: #fff;
+		height: auto;
+		width: 46px;
+	}
+	.pxl-counter--number  {
+		font-size: 90px;
+		@extend .ft-theme-default;
+		color: $primary_color;
+	}
+	.pxl-counter--title {
+		margin-top: -4px;
+		font-size: 17px;
+		line-height: 27px;
+		font-weight: 500;
+		color: #fff;
+		@extend .ft-theme-default;
+	}
+	&.style-2 {
+		.pxl-counter--number  {
+			display: inline-flex;
+		}
+	}
+	&.style-3 {
+		.pxl-counter--number  {
+			display: inline-flex;
+		}
+		.pxl-counter--holder {
+			display: flex;
+			align-items: center;
+			column-gap: 33px;
+		}
+	}
+}
+
+
+.pxl-counter2 {
+	max-width: 172px;
+	.pxl-counter--suffix {
+		display: inline-block;
+	}
+	.pxl-counter--title  {
+		margin-top: 15px;
+		color: #2B2B2B;
+		text-align: center;
+		font-size: 24px;
+		font-style: normal;
+		font-weight: 600;
+		line-height: 34px;
+	}
+	.pxl-counter--inner {
+		display: flex;
+		justify-content: center;
+		position:relative;
+		&:before {
+			position: absolute;
+			content:'';
+			top:23px;
+			left:23px;
+			right:23px;
+			bottom:23px;
+			border-radius: 1000px;
+			background-color: $four_color;
+		}
+		.pxl-counter--number  {
+			position:relative;
+			z-index: 2;
+			color: #000;
+			text-align: center;
+			font-family: Inter;
+			font-size: 36px;
+			font-weight: 600;
+			letter-spacing: -2px;
+		}
+		.pxl-counter--holder  {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			width: 172px;
+			height: 172px;
+		}
+		svg {
+			position:absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+	}
+}
+body.rtl {
+	
+}

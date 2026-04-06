@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- Monitor -->
+  <rect x="6" y="6" width="52" height="36" rx="4"></rect>
+
+  <!-- Base -->
+  <path d="M26 42h12"></path>
+  <path d="M20 52h24"></path>
+  <path d="M32 42v10"></path>
+
+  <!-- User -->
+  <circle cx="24" cy="20" r="4"></circle>
+  <path d="M18 30c1.5-4 10.5-4 12 0"></path>
+
+  <!-- Chat bubble -->
+  <path d="M38 16h12v8H42l-4 3v-3h0z"></path>
+
+</svg>

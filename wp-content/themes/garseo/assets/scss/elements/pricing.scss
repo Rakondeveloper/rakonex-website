@@ -1,0 +1,101 @@
+.pxl-pricing1 {
+	margin-top: 20px;
+	.content-inner {
+		position:relative;
+		padding: 68px 50px 57px 50px;
+		border-radius: 20.009px;
+		background-color:#FFF;
+		box-shadow: 0px 2.401px 16.808px 0px rgba(89, 100, 255, 0.08);
+		border-radius: 20px;
+	}
+	.pxl-item--title-box  {
+		padding: 0 44px;
+		border-radius: 100px;
+		color:  #FFF;
+		font-size: 19.209px;
+		font-style: normal;
+		font-weight: 600;
+		line-height: 49px; 
+		display: block;
+		position:absolute;
+		top: -20px;
+		left: 50%;
+		transform: translatex(-50%);
+		background: linear-gradient(to right, var(--gradient-color-from), var(--gradient-color-to));
+		width: max-content;
+		@media (max-width: 575px) {
+			padding: 0 25px;
+		}
+	}
+	.pxl-title {
+		color:  #3D4C5E;
+		text-align: center;
+		font-size: 25.612px;
+		font-weight: 600;
+		margin-bottom: -1px;
+		line-height: 33.615px; 	
+	}
+	.currency {
+		transform: translatey(-20px);
+		display: inline-block;
+		margin-right: 5px;
+	}
+	.pxl-item--price {
+		color: #1C1C2D;
+		text-align: center;
+		font-size: 57.626px;
+		font-weight: 600;
+		line-height: 65.63px;
+		letter-spacing: -2.305px;
+		.currency {
+			font-size: 25.612px;
+			font-weight: 400;
+		}
+	}
+	.pxl-item--price .time {
+		display: inline-block;
+		color:  #1C1C2D;
+		font-size: 12.806px;
+		font-weight: 400;
+		letter-spacing: 0;
+		transform: translatex(-7px) translatey(-4px);
+	}
+	.pxl-item--feature  {
+		border-top: 1px solid #D9D9D9;
+		padding-top: 41px;
+		.content {
+			display: flex;
+			column-gap: 16px;
+			align-items: center;
+			color: #3D4C5E;
+			font-family: Syne;
+			font-size: 17px;
+			font-weight: 700;
+			line-height: 27.213px;
+			+ .content {
+				margin-top: 20px;
+			}
+		}
+	}
+	.pxl-item--button {
+		margin-top: 90px;
+		display: block;
+		border-radius: 1111px;
+		color: #FFF;
+		text-align: center;
+		font-family: Syne;
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 50px; 
+		width: 100%;
+		padding: 0 15px;
+		background: linear-gradient(to right, var(--gradient-color-from), var(--gradient-color-to));
+		@media (max-width: 575px) {
+			margin-top: 50px;
+		}
+	}
+}
+
+body.rtl {
+	
+}

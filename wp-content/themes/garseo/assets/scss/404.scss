@@ -1,0 +1,102 @@
+.error404 {
+	.wrap-content-404 {
+		background-size: cover;
+		background-position: center bottom;
+		padding: 271px 15px 120px 15px;
+		text-align: center;
+		position:relative;
+		@media (max-width: 1199px) {
+			padding: 100px 15px ;
+		}
+		@media (max-width: 767px) {
+			padding: 70px 15px ;
+		}
+	}
+	.map {
+		position:absolute;
+		left: 50%;
+		top: 174px;
+		z-index: 0;
+		transform: translatex(-50%);
+	}
+	.btn,.pxl-error-image {
+		position:relative;
+		z-index: 2;
+	}
+	.pxl-error-title {
+		color:  #141515;
+		text-align: center;
+		font-family: "Figtree",sans-serif;
+		font-size: 48px;
+		font-style: normal;
+		font-weight: 700;
+		text-transform: capitalize;
+		margin-bottom: 9px;
+		margin-top: 32px;
+		position:relative;
+		z-index: 2;
+		@media (max-width: 767px) {
+			font-size: 30px;
+		}
+	}
+	.pxl-error-description {
+		color: #687799;
+		text-align: center;
+		font-family: "Figtree",sans-serif;
+		font-size: 16px;
+		font-weight: 400;
+		line-height: 26px; 
+		position:relative;
+		z-index: 2;
+	}
+	.search-form {
+		position:relative;
+		z-index: 2;
+		max-width: 723px;
+		margin: 0 auto;
+		position:relative;
+		margin-bottom: 40px;
+		margin-top: 70px;
+
+		@media (max-width: 767px) {
+			margin-top: 30px;
+		}
+		.input-filled {
+			margin: 0;
+		}
+		input {
+			border-radius: 100px;
+			background-color: #FFF;
+			height: 58px;
+			box-shadow: 0px 20px 30px 10px rgba(200, 208, 214, 0.25);
+			color: #687799;
+			font-family: 'Kanit',sans-serif;
+			font-size: 16px;
+			font-weight: 300;
+			padding-left: 25px;
+			padding-right: 70px;
+		}
+		button {
+			position:absolute;
+			width: 58px;
+			height: 100%;
+			top:0;
+			right: 0;
+			border-radius:  0 100px 100px 0;
+			background-color: #A8FC3D;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			@include transition(all .25s cubic-bezier(.645,.045,.355,1));
+			svg path{
+				@include transition(all .25s cubic-bezier(.645,.045,.355,1));
+			}
+			&:hover {
+				background-color: #000;
+				svg path{
+					fill: #fff;
+				}
+			}
+		}
+	}
+}
